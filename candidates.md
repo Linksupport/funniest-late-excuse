@@ -35,7 +35,19 @@ Edits, word by word:
 - "stole my left loafer off the porch" → "took my left loafer hostage" — "hostage" primes the ransom frame that the ending pays off.
 - "A raccoon" → "A raccoon in my building" dropped for length; "in my building" cut as it added nothing — porch already places it.
 
-Final line (115 chars):
+Final line (111 chars):
 > A raccoon took my left loafer hostage and demanded three string cheeses before it would even open negotiations.
 
-Verified length: 115 characters (≤ 160). Landing check, read cold: raccoon (weird) → hostage (crime frame) → string cheese (absurd ransom currency) → "before it would even open negotiations" (the tag: this was the *easy* part of the morning). Every word earns its place.
+Verified length: 111 characters (≤ 160; corrected in Round 4 re-check — Round 3 recorded 115 by mistake). Landing check, read cold: raccoon (weird) → hostage (crime frame) → string cheese (absurd ransom currency) → "before it would even open negotiations" (the tag: this was the *easy* part of the morning). Every word earns its place.
+
+## Round 4 — Re-check
+
+**Read cold, one breath.** "A raccoon took my left loafer hostage and demanded three string cheeses before it would even open negotiations." — 27 syllables, two natural clauses split at "and". Yes: it parses in a single breath, the ransom frame locks in at "hostage", and "even" does the tag work. No stumble words, no quotes to mentally stage, no double "car"-style collision. Confirmed.
+
+**Length correction.** The Round 3 draft recorded "115 chars" — recounted programmatically: the final line is **111 characters**. Also re-verified that the `FINAL_LINE` string constant in `main.py` (concatenated across two source lines) is character-for-character identical to the line above.
+
+**Alternative rejected:** "A raccoon held my left loafer for ransom and charged me three string cheeses just to start talking." Why rejected: "held for ransom" and "start talking" drift the raccoon from animal to full mob-boss impersonator — one abstraction too many, and the reader loses the anchor of *physically holding the shoe*. "Just to start talking" also telegraphs the joke a beat before the period, whereas "before it would even open negotiations" lets "even" land as the last stress. Kept the original.
+
+## Verdict — why the raccoon beats the parrot and the magician
+
+The parrot (S1) is the funniest *story* but the weakest *line*: it spends 154 characters building a scene, then ends on "before I realized I was being pranked" — a summary that explains the joke after the laugh should already have happened, so read cold it lands as an anecdote, not a punchline. The magician (S3) has the best escalation, but it requires the reader to take two hops — trick won't be undone, therefore I had to applaud convincingly — and that half-second of assembly dulls the snap. The raccoon line wins because it does everything in one pass: "hostage" instantly frames the crime, "three string cheeses" is both the specific absurd detail and the ransom demand, and "before it would even open negotiations" is a true closer — the word "even" tells you the cheese was the *easy* part, implying an entire unwritten saga of hard bargaining, which is the joke the reader completes themselves. It is the shortest distance from setup to payoff of the three, and the only one whose last stressed syllable is the punchline.
